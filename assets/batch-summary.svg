@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+<title id="title">Animal Core — verified batch summary</title><desc id="desc">Documentation graphic: 35 output videos, comprising three initial releases and 32 new batch releases, 174 scenes in the new releases. Current hashes match all 35 recorded artifacts. This is not model accuracy.</desc>
+<rect width="1200" height="620" rx="24" fill="#111827"/>
+<text x="64" y="80" fill="#a3e635" font-family="Arial,sans-serif" font-size="19" letter-spacing="3">ANIMAL CORE · ENGINEERING CASE STUDY</text>
+<text x="64" y="145" fill="#f8fafc" font-family="Arial,sans-serif" font-size="42" font-weight="700">A verified local production batch</text>
+<text x="64" y="188" fill="#cbd5e1" font-family="Arial,sans-serif" font-size="21">Approximately 77 minutes of input · Python + FFmpeg · macOS</text>
+<g font-family="Arial,sans-serif"><rect x="64" y="235" width="335" height="175" rx="14" fill="#1f2937"/><text x="90" y="305" font-size="58" font-weight="700" fill="#f8fafc">35</text><text x="90" y="345" font-size="22" fill="#e2e8f0">final MP4 releases</text><text x="90" y="380" font-size="17" fill="#94a3b8">3 initial + 32 new batch releases</text>
+<rect x="432" y="235" width="335" height="175" rx="14" fill="#1f2937"/><text x="458" y="305" font-size="58" font-weight="700" fill="#f8fafc">174</text><text x="458" y="345" font-size="22" fill="#e2e8f0">selected scenes</text><text x="458" y="380" font-size="17" fill="#94a3b8">Across the 32 new releases</text>
+<rect x="800" y="235" width="335" height="175" rx="14" fill="#1f2937"/><text x="826" y="305" font-size="58" font-weight="700" fill="#a3e635">35/35</text><text x="826" y="345" font-size="22" fill="#e2e8f0">matching artifact hashes</text><text x="826" y="380" font-size="17" fill="#94a3b8">Not a classifier accuracy score</text></g>
+<text x="64" y="465" fill="#e2e8f0" font-family="Arial,sans-serif" font-size="23">1080 × 1920 · 29.97 fps · H.264 / AAC</text>
+<text x="64" y="509" fill="#cbd5e1" font-family="Arial,sans-serif" font-size="19">Checked 28 November 2026 · Personal workflow · AI-assisted development</text>
+<text x="64" y="565" fill="#94a3b8" font-family="Arial,sans-serif" font-size="17">Authored documentation graphic — not an application screenshot. Independent ML quality was not measured.</text>
+</svg>

@@ -1,0 +1,8 @@
+# Documentation-only publication allowlist. Review staged files before any commit.
+*
+!.gitignore
+!README.md
+!docs/
+!docs/*.md
+!assets/
+!assets/batch-summary.svg
